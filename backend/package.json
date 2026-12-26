@@ -1,0 +1,30 @@
+{
+ "name": "backend",
+ "private": true,
+ "scripts": {
+  "build": "tsc",
+  "dev": "tsc && node --env-file=.env dist/main.js"
+ },
+ "dependencies": {
+  "@nestjs/common": "^11",
+  "@nestjs/core": "^11",
+  "@nestjs/platform-express": "^11",
+  "@nestjs/jwt": "^11",
+  "@nestjs/passport": "^11",
+  "@nestjs/throttler": "^6",
+  "passport": "^0.7.0",
+  "passport-jwt": "^4.0.1",
+  "bcryptjs": "^3",
+  "class-validator": "^0.14",
+  "class-transformer": "^0.5",
+  "reflect-metadata": "^0.2",
+  "rxjs": "^7",
+  "pg": "^8"
+ },
+ "devDependencies": {
+  "typescript": "^5.7",
+  "@types/node": "^22",
+  "@types/passport-jwt": "^4",
+  "@types/pg": "^8"
+ }
+}

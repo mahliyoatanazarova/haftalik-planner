@@ -1,0 +1,19 @@
+:root{--pink:#eac4ca;--deep:#b8606f;--paper:#fffafa;--soft:#f8e9eb;--ink:#2b2224;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--pink:#673d47;--deep:#e597a5;--paper:#1f181a;--soft:#2e2225;--ink:#f6eaec;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.4 "Trebuchet MS",system-ui,sans-serif}
+main{max-width:1500px;margin:auto;padding:16px}
+header,.nav,.add{display:flex;gap:8px;align-items:center}header{justify-content:space-between;flex-wrap:wrap}
+h1,h2{margin:0;font-size:16px;text-align:center;background:var(--pink);padding:6px 10px}h1{font-size:22px}
+button,input{font:inherit;color:inherit;background:var(--paper);border:1px solid var(--deep);border-radius:4px;padding:5px 9px}
+button{cursor:pointer}input[type=checkbox]{width:18px;height:18px;padding:0;accent-color:var(--deep);flex:none}
+.top{display:grid;grid-template-columns:260px 1fr;gap:16px;margin:16px 0}
+.ring{width:110px;height:110px;border-radius:50%;margin:12px auto;display:grid;place-items:center;background:conic-gradient(var(--deep) calc(var(--p)*1%),var(--soft) 0)}
+.ring span{width:80px;height:80px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font-size:18px}
+.center{text-align:center}.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid var(--soft);padding:3px 6px;text-align:center}td:first-child,th:first-child{text-align:left}
+.chart{display:flex;gap:8px;height:100px;align-items:end;margin:8px 0}.chart div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:end;text-align:center}.chart i{background:var(--deep);display:block}
+.week{display:grid;grid-template-columns:repeat(7,minmax(210px,1fr));gap:10px;overflow-x:auto}
+.task{display:flex;gap:6px;align-items:center;border-bottom:1px solid var(--soft);padding:4px 0}.task span{flex:1;overflow-wrap:anywhere}.done span{text-decoration:line-through;opacity:.6}
+.x{border:0;background:none;padding:0 4px}.add{margin:8px 0}.add input{min-width:0;flex:1}
+.auth{max-width:340px;margin:12vh auto;display:grid;gap:10px}.err{color:var(--deep)}
+@media(max-width:800px){.top{grid-template-columns:1fr}}
